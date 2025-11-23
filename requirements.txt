@@ -1,0 +1,9 @@
+mlflow
+cryptography==41.0.5
+evidently
+pandas
+numpy
+scikit-learn
+deepchecks
+seaborn
+matplotlib

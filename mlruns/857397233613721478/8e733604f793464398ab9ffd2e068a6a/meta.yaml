@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/eight/Documents/hw5_ML_CI_CD/mlruns/857397233613721478/8e733604f793464398ab9ffd2e068a6a/artifacts
+end_time: 1763906135824
+entry_point_name: ''
+experiment_id: '857397233613721478'
+lifecycle_stage: active
+run_id: 8e733604f793464398ab9ffd2e068a6a
+run_name: baseline_random_forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763906128277
+status: 3
+tags: []
+user_id: eight
